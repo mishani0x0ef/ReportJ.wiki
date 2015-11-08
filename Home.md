@@ -27,6 +27,8 @@ Reporting functionality of extension work only on JIRA pages. However you could 
 
 Report information could be added only into editable text fields on page. It works on issue's details and on agile as well. Maybe it works somewhere else, but it's main pages I'm personally using :)
 
+Using of commits information available only in sub-network where API server placed.
+
 ## Base workflows
 
 ### Many of project require to copy issue's title into your report. 
